@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hôtel Glacier, restaurant à Analakely, Antananarivo</title>
+<meta name="description" content="Restaurant, lounge et cabaret au 46, avenue de l'Indépendance, Antananarivo. Ouvert tous les jours de 6h30 à 23h. Réservations au +261 38 33 540 22.">
+<!-- À retirer quand l’hôtel aura validé le site : cache la page des moteurs de recherche --> <meta name="robots" content="noindex"> <link rel="icon" href="images/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Federo&family=Hanken+Grotesk:wght@400;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+
+<header class="top">
+  <a class="logo" href="#accueil"><img src="images/logo.png" alt="Hôtel Glacier, accueil" width="52" height="52"></a>
+  <nav aria-label="Navigation principale">
+    <a href="#restaurant">Restaurant</a>
+    <a href="#lieu">Le lieu</a>
+    <a href="#venir">Nous trouver</a>
+    <a class="btn" href="#reserver">Réserver<span> une table</span></a>
+  </nav>
+</header>
+
+<main id="contenu">
+  <section class="hero" id="accueil">
+    <div class="hero-text">
+      <h1>Hôtel Glacier</h1>
+      <p>Cuisine malgache et cuisine française, à la même table, au cœur d’Analakely.</p>
+      <div class="actions">
+        <a class="btn" href="#reserver">Réserver une table</a>
+        <a class="link" href="tel:+261383354022">Appeler le +261&nbsp;38&nbsp;33&nbsp;540&nbsp;22</a>
+      </div>
+    </div>
+    <div class="show" role="group" aria-label="Photos des plats">
+      <img class="on" src="images/marmite.jpg" width="1600" height="1066" alt="Viande mijotée dans une petite marmite, avec un dôme de riz blanc et une corbeille de pain.">
+      <img src="images/roti.jpg" width="1600" height="1066" alt="Viande rôtie en tranches, légumes et sauce brune.">
+      <img src="images/feuilletes.jpg" width="1600" height="1066" alt="Feuilletés dorés, crème d’herbes et citron vert.">
+      <img src="images/salade.jpg" width="1600" height="1066" alt="Assiette de salade, toasts et volaille dorée.">
+      <button type="button" class="pause">Pause</button>
+    </div>
+  </section>
+
+  <section id="reserver" class="book" aria-labelledby="t-resa">
+    <h2 id="t-resa">Réserver une table</h2>
+    <form id="resa">
+      <label>Votre nom <input name="nom" autocomplete="name" required></label>
+      <label>Date <input name="date" type="date" required></label>
+      <label>Heure <input name="heure" type="time" min="06:30" max="23:00" value="19:00" required></label>
+      <label>Personnes <input name="pers" type="number" min="1" max="100" value="2" inputmode="numeric" required></label>
+      <button class="btn">Réserver par SMS</button>
+      <p class="note" role="status">Un SMS déjà rédigé s’ouvre sur votre téléphone, il reste à l’envoyer. La table est réservée une fois que l’hôtel a confirmé.</p>
+    </form>
+  </section>
+
+  <!-- Annonce : disparaît toute seule après la date indiquée dans data-fin -->
+  <aside class="event" data-fin="2027-01-01T23:59:00+03:00">
+    <p><strong>Brunch du Nouvel An</strong> Vendredi 1er janvier dès 10h, 50&nbsp;000&nbsp;ariary par personne. Places limitées.</p>
+    <a href="#reserver">Réserver le brunch</a>
+  </aside>
+
+  <section id="restaurant" class="resto">
+    <h2 class="wrap">Deux cuisines, une seule adresse</h2>
+    <div class="duo">
+      <article>
+        <img src="images/ragout.jpg" width="1600" height="1066" loading="lazy" alt="Viande en sauce, riz blanc et légumes verts.">
+        <h3>Cuisine malgache</h3>
+        <p>Des viandes mijotées servies avec le riz. Un vendredi par mois, le Zomalagasy est consacré aux plats typiquement malgaches.</p>
+      </article>
+      <article>
+        <img src="images/assiette.jpg" width="1600" height="1066" loading="lazy" alt="Assiette d’entrées avec terrine, verrines et viande poêlée.">
+        <h3>Cuisine française</h3>
+        <p>Des entrées dressées à l’assiette, des viandes rôties, des gratins et des desserts de pâtisserie.</p>
+      </article>
+    </div>
+    <dl class="wrap offer">
+      <div><dt>Le matin</dt><dd>Café et viennoiseries, dont le suisse café à 3&nbsp;000&nbsp;ariary.</dd></div>
+      <div><dt>Sur le pouce</dt><dd>Un large choix de sandwichs, et des glaces en cornet quand il fait chaud.</dd></div>
+      <div><dt>Au Resto Lounge</dt><dd>Bière pression et cocktails, en musique certains soirs.</dd></div>
+    </dl>
+  </section>
+
+  <section id="lieu" class="place">
+    <img src="images/salle.jpg" width="1300" height="1734" loading="lazy" alt="La salle un soir de spectacle : une arche, un lustre, des lumières violettes et un artiste au micro devant les tables.">
+    <div class="place-text">
+      <h2>Le soir, la salle s’anime</h2>
+      <p class="lead">Concerts, jazz au lounge et grands cabarets : les artistes malgaches jouent au milieu des tables.</p>
+      <p><a href="https://www.facebook.com/hotelglaciertana/">Voir le programme sur Facebook</a></p>
+      <p>Vous restez dormir ? L’hôtel a aussi des chambres, demandez-les par téléphone.</p>
+    </div>
+  </section>
+
+  <section id="venir" class="find">
+    <div class="find-text">
+      <h2>Nous trouver</h2>
+      <address>46, avenue de l’Indépendance<br>Analakely, Antananarivo 101</address>
+      <p>Ouvert tous les jours, de 6h30 à 23h.</p>
+      <a class="tel" href="tel:+261383354022">+261&nbsp;38&nbsp;33&nbsp;540&nbsp;22</a>
+      <p class="more"><a href="https://www.google.com/maps/search/?api=1&amp;query=H%C3%B4tel+Glacier+Analakely+Antananarivo">Ouvrir dans Google Maps</a>
+      <a href="https://m.me/hotelglaciertana">Écrire sur Messenger</a></p>
+    </div>
+    <img src="images/facade.jpg" width="2000" height="1046" loading="lazy" alt="Vue ancienne en noir et blanc de l’avenue de l’Indépendance, avec la façade et l’enseigne de l’Hôtel Glacier à l’angle.">
+  </section>
+</main>
+
+<footer class="wrap"><p>Hôtel Glacier, Antananarivo</p><a href="https://www.facebook.com/hotelglaciertana/">Facebook</a></footer>
+
+<div class="callbar"><a href="#reserver">Réserver</a><a href="tel:+261383354022">Appeler</a></div>
+<script src="script.js"></script>
+</body>
+</html>
